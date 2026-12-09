@@ -7,8 +7,10 @@ workflows:
         - 'actions/cache@v2'
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-java@v1.4.5'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'holvonix-open/setup-bazelisk@v0.6.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v2':
         ref: 'v2'
